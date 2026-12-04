@@ -15,7 +15,7 @@ $\color{#FA8B50}{\text{).}}$
 <img width="100" height="auto" alt="image" src="https://external-media.spacehey.net/media/sR28OpYXGvUXAzECe2xWJiXTwhjHxjo_5fZqxvOakRxg=/https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/c350de11-8c52-4be4-bc28-608bfd99bd53/d84rfzh-619bad1a-261f-4ea3-9e8e-3293ad1978b6.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcL2MzNTBkZTExLThjNTItNGJlNC1iYzI4LTYwOGJmZDk5YmQ1M1wvZDg0cmZ6aC02MTliYWQxYS0yNjFmLTRlYTMtOWU4ZS0zMjkzYWQxOTc4YjYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.rMt0oKt9BvnE0fjyq254SoVb5VgouyzxVqIWX-_aNBo" />
 
 <p align="center"> 
-$\color{#FA8B50}{\text{i listen: malice mizer, buck-tick, plastic tree, creep-p, maretu, tokyopill, sewerslvt/cynthoni, cosmo@bousou-p, goreshit, juztan, rory in early 20s, imperial circus dead decadence, undead corporation, unlucky morpheus, cross vein, hallucination aria, panchiko, птицу емъ, 4 позиции бруно, порез на собаке, свидетельство о смерти and more}}$
+$\color{#FA8B50}{\text{i listen: plastic tree, maretu, tokyopill, sewerslvt/cynthoni, cosmo@bousou-p, goreshit, juztan, imperial circus dead decadence, undead corporation, unlucky morpheus, hallucination aria, panchiko, птицу емъ, 4 позиции бруно, порез на собаке, свидетельство о смерти and much more}}$
 
 <p align="center"> 
 $\color{#D164A4}{\text{bye.}}$
